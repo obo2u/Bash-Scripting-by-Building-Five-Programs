@@ -90,3 +90,7 @@ __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 ./questionnaire.sh
 echo --help
 man echo
+man
+man echo
+echo -e \n~~Questionnaire ~~\n
+echo -e \n~~ Questionnaire ~~\n
