@@ -140,3 +140,4 @@ ls --color=auto
 ls --color=auto -l
 ls --color=auto -y
 help test
+[[ -a countdown.sh ]]
