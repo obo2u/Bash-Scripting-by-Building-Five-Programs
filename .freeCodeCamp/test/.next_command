@@ -108,3 +108,4 @@ ls --color=auto -l
 help
 man
 man if
+help if
