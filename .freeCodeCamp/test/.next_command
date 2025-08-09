@@ -118,3 +118,5 @@ help if
 help
 help [[ expression ]]
 help test
+./countdown 5
+./countdown.sh 5
