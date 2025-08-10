@@ -252,3 +252,6 @@ echo LANG
 echo $LANG
 declare -p
 echo $RANDOM
+./bingo
+./bingo.sh
+./bingo.sh
