@@ -286,3 +286,4 @@ __vsc_prompt_cmd_original
 echo $I
 __vsc_prompt_cmd_original
 $(( I + 4 ))
+echo $(( I + 4 ))
