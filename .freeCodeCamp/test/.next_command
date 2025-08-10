@@ -154,3 +154,4 @@ help [[ expression ]]
 ./countdown.sh -1
 help test
 help
+./countdown.sh 10
