@@ -361,3 +361,4 @@ trap '__vsc_preexec_all "$_"' DEBUG
 __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 J=$((I - 6))
 echo $J
+echo $((J*5+25))
