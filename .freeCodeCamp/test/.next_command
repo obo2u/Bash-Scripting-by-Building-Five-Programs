@@ -508,3 +508,5 @@ __vsc_prompt_cmd_original
 VAR = "hello world"
 VAR = echo "hello world"
 VAR="hello world"
+echo VAR
+echo $VAR
