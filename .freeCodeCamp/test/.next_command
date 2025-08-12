@@ -562,3 +562,4 @@ help
 help type
 help echo
 type echo
+type read
