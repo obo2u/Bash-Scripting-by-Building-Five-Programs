@@ -553,3 +553,6 @@ trap '__vsc_preexec_all "$_"' DEBUG
 __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 touch five.sh
 chmod +x five.sh
+./questionnaire.sh
+./ five.sh
+./five.sh
