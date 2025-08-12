@@ -563,3 +563,4 @@ help type
 help echo
 type echo
 type read
+type if
