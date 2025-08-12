@@ -556,3 +556,4 @@ chmod +x five.sh
 ./questionnaire.sh
 ./ five.sh
 ./five.sh
+clear
